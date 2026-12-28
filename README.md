@@ -1,4 +1,3 @@
-# Recreational-tourism-and-urban-tourism-
 # Beach Tourism vs Urban Recreational Tourism – Visitor Analysis
 
 ## Project Overview
